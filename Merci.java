@@ -1,0 +1,1 @@
+class Merci{ System.println("Merci") }
