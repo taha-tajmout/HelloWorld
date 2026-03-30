@@ -1,3 +1,3 @@
 class Merci{
-    public static void main() 
-    {System.println("Hello-World") }
+    public static void main(String args []) 
+    {System.println("Hello-World"); }}
